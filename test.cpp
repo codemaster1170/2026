@@ -1,11 +1,7 @@
 #include<iostream>
-using namespace std;
-
+using namespace std
 int main()
 {
-	printf("czx");
-	
-
-
+	printf("曹子鑫");
 	return 0;
 }
